@@ -4,14 +4,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bashar%20Khoujah&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Computer%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=55&descSize=16" />
 
 <!-- Typing animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD9F7&center=true&vCenter=true&multiline=true&width=650&height=120&lines=I+build+scalable%2C+production-ready+systems+%F0%9F%9A%80;Full-Stack+%E2%80%A2+Backend+%E2%80%A2+ML+Integrations;Open+to+Junior+%2F+Full-Stack+roles+worldwide+%F0%9F%8C%8D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD9F7&center=true&vCenter=true&multiline=true&width=650&height=120&lines=I+build+scalable%2C+production-ready+systems+%F0%9F%9A%80;Full-Stack+%E2%80%A2+Backend+%E2%80%A2+ML+Integrations;Open+to+Full-Stack+%2F+Backend+roles+worldwide+%F0%9F%8C%8D" alt="Typing SVG" />
 
 <br/>
 
 <!-- Open to Work badge -->
-<a href="https://www.linkedin.com/in/bashar-khoujah-a717b4238/">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Available%20Now-Open%20to%20Junior%20%2F%20Full--Stack%20Roles-2ea44f?style=for-the-badge" alt="Open to Work"/>
-</a>
+[![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20Available%20Now-OPEN%20TO%20FULL--STACK%20%2F%20BACKEND%20DEVELOPER-2ea44f?style=for-the-badge)](https://www.linkedin.com/in/bashar-khoujah-a717b4238/)
 <a href="mailto:basharhas1999@gmail.com">
   <img src="https://img.shields.io/badge/%F0%9F%93%A7%20Let's%20Talk-Email%20Me-blue?style=for-the-badge" alt="Email Me"/>
 </a>
@@ -36,15 +34,15 @@
 
 ## 👋 Hello, I'm Bashar
 
-> A passionate **Computer Engineering graduate** who turns ideas into **production-ready systems**. I've built and shipped 4+ full-stack applications, from multi-tenant SaaS platforms to AI-powered learning tools. Currently looking for a team where I can contribute, learn fast, and build meaningful software.
+> A passionate **Computer Engineering graduate** who turns ideas into **production-ready systems**. I build full-stack applications with Spring Boot, Node.js, and Next.js, with an interest in AI integrations. Currently looking for a team where I can contribute, learn fast, and build meaningful software.
 
 ```typescript
 const bashar = {
   location:    "Istanbul, Turkey 🇹🇷",
   education:   "B.Sc. Computer Engineering — Fatih Sultan Mehmet Vakıf University",
-  role:        "Open to Junior / Full-Stack / Backend Developer roles",
+  role:        "Open to Full-Stack / Backend Developer roles",
   currentFocus: ["Next.js 15", "Spring Boot", "System Design", "AI / LLM Integrations"],
-  languages:   ["Arabic 🇸🇾", "English 🇬🇧", "Turkish 🇹🇷"],
+  languages:   ["Arabic 🇸🇾", "English 🇺🇸", "Turkish 🇹🇷"],
   superpower:  "Shipping clean, scalable code — fast. ⚡",
   funFact:     "I learn best by building real products from scratch."
 };
@@ -79,71 +77,6 @@ Trilingual communicator with experience working across cultures. Remote-friendly
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🍽️ SaaS Electronic Menu
-> **Multi-tenant digital menu platform for restaurants**
-
-- 🌐 **Multilingual UI** (Arabic / English / Turkish)
-- 🏢 **Multi-tenant architecture** with isolated data per business
-- 📱 **Mobile-first** responsive design
-- 🔐 Secure JWT authentication & role management
-
-**Tech:** `Next.js` `Node.js` `MongoDB` `Tailwind`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/bashar0101)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 Company Management System
-> **Smart attendance & HR management platform**
-
-- 📱 **QR-based check-in** system for employees
-- 👥 **Role-based dashboards** (Manager / Employee views)
-- 📄 **PDF report export** via PDFKit
-- 📊 Real-time attendance analytics
-
-**Tech:** `React` `Node.js` `MongoDB` `JWT` `PDFKit`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/bashar0101)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 StudyAI
-> **AI-powered learning platform for students**
-
-- 🎯 **3 study modes:** Free Study, Quiz, Timed Exam
-- 🤖 **Claude API** for intelligent question generation
-- 📧 **JWT auth** with email verification flow
-- ⚡ **Redis caching** for fast session performance
-
-**Tech:** `Next.js` `PostgreSQL` `Redis` `Node.js` `Claude API`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/bashar0101)
-
-</td>
-<td width="50%" valign="top">
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-*👉 All 3 projects were designed, built, and deployed end-to-end — from database schema to production deployment.*
-
-</div>
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -151,7 +84,6 @@ Trilingual communicator with experience working across cultures. Remote-friendly
 ### 💻 Languages
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
@@ -168,7 +100,6 @@ Trilingual communicator with experience working across cultures. Remote-friendly
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 
 ### 🤖 Machine Learning & AI
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -203,7 +134,7 @@ Trilingual communicator with experience working across cultures. Remote-friendly
 | ☁️ **Cloud & DevOps** | Docker Compose, CI/CD with GitHub Actions, AWS ECS | 🟢 Active |
 | 🏗️ **System Design** | Scalability, caching strategies, microservices | 🟡 Learning |
 | 🤖 **AI / LLM Engineering** | RAG pipelines, prompt engineering, vector DBs | 🟡 Learning |
-| 🧪 **Testing** | Jest, React Testing Library, integration tests | 🟡 Learning |
+<!-- | 🧪 **Testing** | Jest, React Testing Library, integration tests | 🟡 Learning | -->
 
 </div>
 
@@ -240,7 +171,7 @@ Trilingual communicator with experience working across cultures. Remote-friendly
 
 <div align="center">
 
-> I'm **actively looking** for my first full-time role as a **Junior Developer**, **Full-Stack Engineer**, or **Backend Developer**.
+> I'm **actively looking** for a **Full-Stack Developer**, or **Backend Developer** role.
 > Remote, hybrid, or on-site in Istanbul / Europe — I'm flexible and eager to contribute from day one.
 
 <br/>
